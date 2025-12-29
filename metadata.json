@@ -1,0 +1,9 @@
+{
+  "name": "Sheypoor Minimal (Karaj)",
+  "description": "A premium, Apple-style minimalist classifieds app focused on mobile experience for Karaj listings.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
